@@ -6,6 +6,7 @@
 - Game & Title seekers
 - Play Next Stream
 - Prediction Summaries
+- Filter messages: VIP/Mod/Verified/Staff-only, Bans/Bits 
 
 ### Current Message features:
 - Emotes, Bits (all types)
@@ -23,4 +24,4 @@
 - Event Log
 
 ### Work-In-Progress (User):
-- Add filter button for chat for messages: VIP/Mod/Verified/Staff-only, User(s)-specific only
+- None, suggest to me at sputchik@gmail.com
